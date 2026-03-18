@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "614116673001",
+    "project_id": "first-app-45008",
+    "storage_bucket": "first-app-45008.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:614116673001:android:7f0f8f90397a8fb50b3778",
+        "android_client_info": {
+          "package_name": "com.example.daftar_belanja"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDmt7DhOTVQ0Sxrea4yjybMy6djQMaFH2M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
